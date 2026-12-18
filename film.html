@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Possible Worlds | Xiangyu Jiang</title><meta name="description" content="Possible Worlds, a 24-second animation.">
+<link rel="icon" href="assets/favicon.png"><link rel="stylesheet" href="assets/academic.css">
+</head><body>
+<header><div class="shell"><a class="brand" href="./">Xiangyu Jiang</a><nav aria-label="Main navigation">
+<a href="./#publications"><span lang="en">Publications</span><span lang="zh-CN">论文</span></a>
+<a href="cv.pdf"><span lang="en">CV</span><span lang="zh-CN">简历</span></a>
+<a href="film.html"><span lang="en">Animation</span><span lang="zh-CN">动画</span></a>
+<button id="langBtn" type="button" aria-label="Switch to Chinese">中文</button>
+</nav></div></header>
+<main class="shell" id="home"><section class="film-page" aria-labelledby="film-title"><h1 id="film-title"><span lang="en">Possible Worlds</span><span lang="zh-CN">可能的世界</span></h1>
+<a href="./"><span lang="en">← Back to homepage</span><span lang="zh-CN">← 返回首页</span></a>
+<video id="animation" controls muted playsinline preload="metadata" poster="assets/possible-worlds-v2-poster.webp" aria-labelledby="film-title">
+<source src="assets/possible-worlds-v2-mobile.mp4" media="(max-width: 640px)" type="video/mp4">
+<source src="assets/possible-worlds-v2.mp4" type="video/mp4">
+<a href="assets/possible-worlds-v2.mp4"><span lang="en">Open the video</span><span lang="zh-CN">打开视频</span></a>
+</video><p class="caption"><span lang="en">24 seconds</span><span lang="zh-CN">24 秒</span> · <a href="assets/possible-worlds-v2.mp4"><span lang="en">Full-resolution video</span><span lang="zh-CN">高清原片</span></a></p>
+<script>const v=document.getElementById('animation');if(!matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(()=>{});</script></section></main>
+<footer><div class="shell">© 2026 Xiangyu Jiang</div></footer>
+<script>(()=>{const r=document.documentElement;let lang;try{lang=localStorage.getItem('lang')}catch{};function refresh(x){r.lang=x;document.getElementById('langBtn').textContent=x==='en'?'中文':'English';document.getElementById('langBtn').setAttribute('aria-label',x==='en'?'Switch to Chinese':'切换到英文')}refresh(lang==='zh'||lang==='zh-CN'?'zh-CN':'en');document.getElementById('langBtn').addEventListener('click',()=>{const x=r.lang==='en'?'zh-CN':'en';refresh(x);try{localStorage.setItem('lang',x==='en'?'en':'zh')}catch{}})})();</script>
+</body></html>
